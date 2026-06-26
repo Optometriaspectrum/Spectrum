@@ -1,0 +1,10 @@
+{
+  "total_personas": 150,
+  "municipios_alcanzados": ["Zipaquirá", "Nemocón", "Cogua"],
+  "jornadas": 12,
+  "coordenadas_mapa": [
+    { "lat": 5.0219, "lng": -74.0047, "label": "Zipaquirá - Sede principal" },
+    { "lat": 5.0671, "lng": -73.9787, "label": "Nemocón - Jornada comunitaria" },
+    { "lat": 5.0486, "lng": -74.0312, "label": "Cogua - Brigada empresarial" }
+  ]
+}
